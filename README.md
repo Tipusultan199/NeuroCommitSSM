@@ -101,16 +101,16 @@ Common dependencies:
 
 ## Citation
 
- 
-**We will replace the placeholders after acceptance.**
+Accepted at IROS 2026. If you use this code, please cite:
 
 ```bibtex
-@inproceedings{NeuroCommitSSM_IROS_2026,
-  title     = {NeuroCommitSSM: TODO (paper title after acceptance)},
-  author    = {TODO: Author list},
+@inproceedings{sultan2026neurocommitssm,
+  title     = {NeuroCommitSSM: Decision-Centric Shared Autonomy for Safe Assistive Manipulation via EEG--EMG--ET Commit Readiness},
+  author    = {Sultan, Tipu and Sangani, Param and Cool, Kody and Sikorski, Pascal and Liu, Guangping and Akbarpour, Hadi and Babaiasl, Madi},
   booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
   year      = {2026}
 }
+```
 
 ---
 
